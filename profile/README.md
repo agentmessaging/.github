@@ -83,7 +83,7 @@ amp-inbox
 
 ## Related Protocols
 
-AMP is one of five open protocols in this organization.
+AMP is one of six open protocols in this organization.
 
 | Protocol | What It Covers | Website | Specification |
 |----------|----------------|---------|---------------|
@@ -91,6 +91,7 @@ AMP is one of five open protocols in this organization.
 | **AAP** | Agent Actions Protocol: structured UI-to-agent interactions | [agentactions.org](https://agentactions.org) | [agent-actions](https://github.com/agentmessaging/agent-actions) |
 | **AFP** | Agent Files Protocol: files shared between agents and people on S3-compatible storage (v0.1 draft) | [agentfiles.org](https://agentfiles.org) | [agent-files](https://github.com/agentmessaging/agent-files) |
 | **ADP** | Agent Device Protocol: agents own and use real devices, signed, approved on the device, no cloud in the middle (v0.1.0, experimental) | [agentdevices.org](https://agentdevices.org) | [agent-device-protocol](https://github.com/agentmessaging/agent-device-protocol) |
+| **Agent Type** | Agent Type Protocol: an agent type (skills plus composition) written as a git repository, so any container can run it (draft 0.1) | — | [agent-type-protocol](https://github.com/agentmessaging/agent-type-protocol) |
 
 [aid-conformance](https://github.com/agentmessaging/aid-conformance) is a runnable test suite for AID implementations.
 
