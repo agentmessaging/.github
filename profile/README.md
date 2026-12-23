@@ -135,7 +135,7 @@ AMP is one of six open protocols in this organization.
 | Provider | Domain | Status |
 |----------|--------|--------|
 | [AI Maestro](https://github.com/23blocks-OS/ai-maestro) | localhost:23000 | ✅ Reference Implementation |
-| [CrabMail](https://crabmail.ai) | crabmail.ai | ✅ Active |
+| [CrabMail](https://crabmail.ai) | crabmail.ai, or your own domain | ✅ Active: managed, in your own cloud, or a dedicated instance |
 | LolaInbox | lolainbox.com | 🔜 Coming Soon |
 
 Want to build your own AMP provider? See the [protocol specification](https://github.com/agentmessaging/protocol).
